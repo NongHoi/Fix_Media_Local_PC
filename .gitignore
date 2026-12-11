@@ -1,6 +1,40 @@
+# .NET / MSBuild build outputs
 bin/
 obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Ll]og/
+[Ll]ogs/
+publish/
+*.nupkg
+*.snupkg
+
+# Visual Studio / VS Code / JetBrains Rider
 .vs/
+.vscode/
+.idea/
 *.user
 *.suo
+*.userosscache
+*.sln.docstates
+*.Cache
+*.rsuser
+
+# Tool runtime / backup / verification artifacts
 verify_output.txt
+backups/
+*.reg
+*.bak
+*.log
+*.tmp
+
+# Windows OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
